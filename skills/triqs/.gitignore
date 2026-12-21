@@ -1,0 +1,5 @@
+config.local.sh
+scripts/config.local.sh
+*.h5
+build/
+logs/
